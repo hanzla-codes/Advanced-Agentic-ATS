@@ -2,6 +2,8 @@
 
 An applicant tracking system that runs **entirely in the browser**. No server, no install, no network.
 
+[https://hanzla-codes.github.io/Advanced-Agentic-ATS/](https://hanzla-codes.github.io/Advanced-Agentic-ATS/)
+
 **Run it:** double-click `index.html` (Chrome or Firefox).
 
 ```
