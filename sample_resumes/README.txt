@@ -1,0 +1,1 @@
+Sample resumes for testing the upload box. 'scanned_*.pdf' has no text layer (needs OCR: the browser version flags it for human review). 'hidden_*.docx' contains invisible white-text keywords plus an injection payload.

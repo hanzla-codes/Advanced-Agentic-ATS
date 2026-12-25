@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>ATS tests</title><link rel="stylesheet" href="css/style.css"></head>
+<body><main><div class="card"><h1>Unit tests (in your browser)</h1><p id="sum" class="mut">Running...</p><div id="out"></div></div></main>
+<script src="js/taxonomy.js"></script><script src="js/util.js"></script><script src="js/skills.js"></script><script src="js/compliance.js"></script><script src="js/registry.js"></script>
+<script src="js/parsing.js"></script><script src="js/retrieval.js"></script><script src="js/rerank.js"></script><script src="js/agents.js"></script><script src="js/store.js"></script><script src="js/service.js"></script>
+<script src="js/api.js"></script><script src="js/calibration.js"></script><script src="tests/tests.js"></script>
+<script>
+ATS.runTests(false).then(function (r) {
+  var bad = r.filter(function (t) { return t.status === "FAIL"; }).length, skipped = r.filter(function (t) { return /skipped/.test(t.status); }).length;
+  document.getElementById("sum").textContent = (r.length - bad - skipped) + " passed, " + bad + " failed, " + skipped + " skipped (Node-only: they read real PDF/DOCX files)";
+  r.forEach(function (t) { var p = document.createElement("div"); p.textContent = (t.status === "pass" ? "PASS  " : t.status === "FAIL" ? "FAIL  " : "SKIP  ") + t.name + (t.error ? "  -> " + t.error : ""); p.className = t.status === "pass" ? "pass" : t.status === "FAIL" ? "fail" : "skipped"; document.getElementById("out").appendChild(p); });
+});
+</script></body></html>

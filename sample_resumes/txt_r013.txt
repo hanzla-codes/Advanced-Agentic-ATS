@@ -1,0 +1,23 @@
+Carlos Ali
+carlos.ali84@example.com   +92 306 7788874   Lahore, Pakistan
+
+SUMMARY
+Self-driven analytics engineer with 5 years of experience in statistics, numpy.
+
+EXPERIENCE
+Analytics Engineer | Helix Works | 2025 - Present
+- Optimised performance of production workloads with predictive modeling and nlp.
+Applied Scientist | Vertex Soft | Jan 2023 - Oct 2025
+- Collaborated with the team on projects built around tableau.
+- vectorised numerical computation with n-dimensional arrays.
+- Delivered features end to end with statistics, improving reliability.
+Analytics Engineer | DataForge | Nov 2021 - Jan 2023
+- Mentored junior engineers on sklearn.
+- Hands-on: wrote production scripts and services in the snake-named scripting language.
+- Hands-on: wrote joins, window functions and stored procedures against relational tables.
+
+SKILLS
+machine learning, nlp, numpy, sklearn, query optimisation
+
+EDUCATION
+BSIT, Govt College University, 2017

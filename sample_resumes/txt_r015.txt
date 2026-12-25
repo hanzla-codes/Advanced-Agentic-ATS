@@ -1,0 +1,25 @@
+Sofia Mirza
+sofia.mirza4@example.com   +92 347 2153650   Lahore, Pakistan
+
+SUMMARY
+Collaborative api developer with 12 years of experience in docker, ci/cd.
+
+EXPERIENCE
+API Developer | Orchid Analytics | Jan 2025 - Present
+- Mentored junior engineers on soa.
+- Hands-on: wrote joins, window functions and stored procedures against relational tables.
+Software Engineer | BlueOrbit | Feb 2022 - Jan 2025
+- Used gitlab to automate manual work and cut turnaround time.
+- automated build, test and release pipelines.
+Software Engineer | Orchid Analytics | 2016 - 2021
+- Collaborated with the team on projects built around containers and predictive modelling.
+Backend Engineer | Helix Works | Sep 2014 - Jun 2016
+- Delivered features end to end with Python, improving reliability.
+- tuned relational stores with pgbouncer and vacuum policies.
+- Day to day I exposed JSON endpoints with versioned resource routes.
+
+SKILLS
+ci/cd, git, microservices, psql, redis
+
+EDUCATION
+BS Software Engineering, University of Punjab, 2009

@@ -1,0 +1,5 @@
+Bundled third-party libraries (local copies so the app works offline):
+- pdf.js 3.11.174 (pdf.min.js, pdf.worker.min.js)  Apache-2.0  https://github.com/mozilla/pdf.js
+- mammoth 1.x (mammoth.browser.min.js)             BSD-2-Clause https://github.com/mwilliamson/mammoth.js
+- JSZip 3.x (jszip.min.js)                         MIT (dual MIT/GPLv3; used under MIT) https://github.com/Stuk/jszip
+All other code in this folder is the project's own.

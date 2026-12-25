@@ -1,0 +1,19 @@
+Wei Chen
+wei.chen163@example.com   +92 342 7136968   Lahore, Pakistan
+
+SUMMARY
+Detail-oriented etl developer with 2 years of experience in terraform, airflow.
+
+EXPERIENCE
+ETL Developer | Orchid Analytics | 2024 - Present
+- Mentored junior engineers on terraform.
+- In this role I scheduled dependency-aware jobs as directed graphs.
+
+SKILLS
+Java, sql, terraform
+
+EDUCATION
+BSCS, Superior University, 2021
+
+CERTIFICATIONS
+Google Cloud Associate

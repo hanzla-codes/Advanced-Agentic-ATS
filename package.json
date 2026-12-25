@@ -1,0 +1,13 @@
+{
+  "name": "agentic-ats-web",
+  "version": "1.0.0",
+  "description": "Advanced Agentic ATS in plain HTML, CSS and JavaScript (runs in the browser, no server)",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run_node.js",
+    "smoke": "node tests/ui_smoke.js",
+    "eval": "node tools/run_eval.js",
+    "report": "node tools/build_report.js"
+  },
+  "devDependencies": { "jsdom": "*", "jszip": "*", "mammoth": "*", "pdfjs-dist": "3.11.174" }
+}
